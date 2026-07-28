@@ -36,15 +36,32 @@
 
 # Cenario: Decisão do VAR
 
-teve_gol = True
-revisao_do_var = "mao" #legal, impedido, mao, falta
+# teve_gol = True
+# revisao_do_var = "mao" #legal, impedido, mao, falta
 
-if teve_gol:
-    print ("Gol confirmado!")
+# if teve_gol:
+#     print ("Gol confirmado!")
 
-    if revisao_do_var == "legal":
-        print("Gol confirmado pelo VAR!")
-    else:
-        print("Gol anulado pelo VAR!")
-else:
-    print("Não teve gol")
+#     if revisao_do_var == "legal":
+#         print("Gol confirmado pelo VAR!")
+#     else:
+#         print("Gol anulado pelo VAR!")
+# else:
+#     print("Não teve gol")
+
+# if teve_gol and revisao_do_var == "legal":
+#     print("Gol confirmado pelo VAR!")
+# else:
+#     print("Gol anulado pelo VAR!")
+
+pontos = 6
+saldo_gols = 4
+jogo_direto_contra_lider = True
+gols_marcados = 7
+
+if pontos >=7 and saldo_gols > 3:
+    print("Já está na liderança!")
+elif pontos == 6 and jogo_direto_contra_lider and saldo_gols >= 3:
+    print("Pode assumir a liderança se vencer o jogo direto!")
+elif pontos == 6 and saldo_gols < 3 and gols_marcados < 5:
+    print("Precisa ganhar e torcer!")
