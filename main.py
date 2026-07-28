@@ -20,16 +20,31 @@
 #else:
     #print("Cartão vermelho.")
 
-saldo_flamengo = 2
-saldo_vasco = 1
+# saldo_flamengo = 2
+# saldo_vasco = 1
 
-if saldo_flamengo > saldo_vasco:
-    print("Flamengo classificado")
-elif saldo_flamengo < saldo_vasco:
-    print("Vasco classificado")
-elif saldo_flamengo == saldo_vasco:
-    print("Passe para o próximo critério de desempate.")
-elif saldo_flamengo == 0 and saldo_vasco == 0:
-    print("Fluminense classificado.")
+# if saldo_flamengo > saldo_vasco:
+#     print("Flamengo classificado")
+# elif saldo_flamengo < saldo_vasco:
+#     print("Vasco classificado")
+# elif saldo_flamengo == saldo_vasco:
+#     print("Passe para o próximo critério de desempate.")
+# elif saldo_flamengo == 0 and saldo_vasco == 0:
+#     print("Fluminense classificado.")
+# else:
+#     print("Vasco classificado.")
+
+# Cenario: Decisão do VAR
+
+teve_gol = True
+revisao_do_var = "mao" #legal, impedido, mao, falta
+
+if teve_gol:
+    print ("Gol confirmado!")
+
+    if revisao_do_var == "legal":
+        print("Gol confirmado pelo VAR!")
+    else:
+        print("Gol anulado pelo VAR!")
 else:
-    print("Vasco classificado.")
+    print("Não teve gol")
