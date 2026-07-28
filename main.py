@@ -11,11 +11,25 @@
 #else:
     #print("Defesa do goleiro!")
 
-gravidade_da_falta = "moderada"
+#gravidade_da_falta = "moderada"
 
-if gravidade_da_falta == "leve":
-    print("Só advertência.")
-elif gravidade_da_falta == "moderada":
-    print("Cartão amarelo.")
+#if gravidade_da_falta == "leve":
+    #"print("Só advertência.")
+#elif gravidade_da_falta == "moderada":
+    #print("Cartão amarelo.")
+#else:
+    #print("Cartão vermelho.")
+
+saldo_flamengo = 2
+saldo_vasco = 1
+
+if saldo_flamengo > saldo_vasco:
+    print("Flamengo classificado")
+elif saldo_flamengo < saldo_vasco:
+    print("Vasco classificado")
+elif saldo_flamengo == saldo_vasco:
+    print("Passe para o próximo critério de desempate.")
+elif saldo_flamengo == 0 and saldo_vasco == 0:
+    print("Fluminense classificado.")
 else:
-    print("Cartão vermelho.")
+    print("Vasco classificado.")
