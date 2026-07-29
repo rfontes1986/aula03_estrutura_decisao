@@ -54,14 +54,27 @@
 # else:
 #     print("Gol anulado pelo VAR!")
 
-pontos = 6
-saldo_gols = 4
-jogo_direto_contra_lider = True
-gols_marcados = 7
+# pontos = 6
+# saldo_gols = 4
+# jogo_direto_contra_lider = True
+# gols_marcados = 7
 
-if pontos >=7 and saldo_gols > 3:
-    print("Já está na liderança!")
-elif pontos == 6 and jogo_direto_contra_lider and saldo_gols >= 3:
-    print("Pode assumir a liderança se vencer o jogo direto!")
-elif pontos == 6 and saldo_gols < 3 and gols_marcados < 5:
-    print("Precisa ganhar e torcer!")
+# if pontos >=7 and saldo_gols > 3:
+#     print("Já está na liderança!")
+# elif pontos == 6 and jogo_direto_contra_lider and saldo_gols >= 3:
+#     print("Pode assumir a liderança se vencer o jogo direto!")
+# elif pontos == 6 and saldo_gols < 3 and gols_marcados < 5:
+#     print("Precisa ganhar e torcer!")
+
+revisao_do_var_novo = "impedido"
+match revisao_do_var_novo:
+    case "legal":
+        print("Gol confirmado pelo VAR!")
+    case "impedido":
+        print("Gol anulado pelo VAR!")
+    case "mao":
+        print("Gol anulado pelo VAR!")
+    case "falta":
+        print("Gol anulado pelo VAR!")
+    case _:
+        print("Gol confirmado pelo VAR!")
